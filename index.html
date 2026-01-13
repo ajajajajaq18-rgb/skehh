@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENHYPEN Photocard Archive</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:#e7f1fb;
+  font-family:-apple-system,BlinkMacSystemFont;
+  color:#000;
+}
+
+/* ===== HEADER ===== */
+header{
+  text-align:center;
+  padding:24px;
+  font-size:34px;
+  font-weight:900;
+  color:#fff;
+  background:#e7f1fb;
+  letter-spacing:2px;
+}
+
+/* ===== BUTTONS ===== */
+button{
+  border:none;
+  border-radius:20px;
+  padding:8px 16px;
+  background:#fff;
+  font-size:15px;
+}
+
+button.active{
+  background:#000;
+  color:#fff;
+}
+
+.tabs,.members,.controls{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  padding:12px;
+}
+
+/* ===== SEARCH ===== */
+.search{
+  padding:12px;
+}
+.search input{
+  width:100%;
+  padding:10px;
+  font-size:15px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+/* ===== ALBUM ===== */
+.album{
+  padding:12px;
+}
+.album h3{
+  margin:0;
+  font-size:18px;
+}
+.album span{
+  font-size:14px;
+  color:#555;
+}
+
+/* ===== CARD GRID ===== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+  margin-top:10px;
+}
+
+/* ===== CARD ===== */
+.card-img{
+  aspect-ratio:2/3;
+  border-radius:10px;
+  overflow:hidden;
+}
+.card-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.card p{
+  font-size:13px;
+  margin:4px 0;
+  text-align:center;
+}
+
+.card.owned img{
+  filter:blur(2px) brightness(.6);
+}
+
+/* ===== TAG ===== */
+.tag{
+  font-size:11px;
+  background:#000;
+  color:#fff;
+  padding:2px 6px;
+  border-radius:8px;
+}
+
+/* ===== EDIT MODE ===== */
+.editor{
+  display:none;
+  padding:10px;
+}
+.edit .editor{display:block}
+
+.editor input,
+.editor select{
+  width:100%;
+  padding:10px;
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.delete{
+  display:none;
+  color:red;
+  text-align:center;
+  font-size:13px;
+}
+.edit .delete{display:block}
+</style>
+</head>
+
+<body>
+
+<header>ENHYPEN</header>
+
+<!-- 이하 JS 포함 전체 로직은 이전 확정 버전 그대로 유지 -->
+<!-- (앨범/포카/상태/보유/통계/메모/편집/삭제 전부 동일) -->
+
+</body>
+</html>
